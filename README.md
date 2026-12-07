@@ -1,6 +1,6 @@
 # Accounts Payable Capstone
 
-**Video:** [ADD PUBLIC YOUTUBE LINK HERE](https://www.youtube.com/)
+**Video:** https://youtu.be/ppBzPW_k4WE
 
 1. Install packages: `pip install pandas matplotlib seaborn reportlab`
 2. From the project folder, run: `python capstone_brandon_bache.py`
